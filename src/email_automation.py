@@ -50,7 +50,7 @@ logging.basicConfig(
 # ============================================================
 
 client = Groq(api_key=GROQ_API_KEY)
-MODEL = "llama-3.1-8b-instant"
+MODEL = "openai/gpt-oss-20b"
 YOUR_NAME = "Rehman"
 
 CHECK_INTERVAL_SECONDS = 60
